@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Samuel Ochoche Peter — Web & Software Developer, Data Analyst, Tech Instructor, and Digital Marketer. View my projects, skills, and experience." />
+
+  <title>Japhet Mashal Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style2.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <div class="hero-header">
+    <div class="wrapper">
+      <header>
+        <div class="logo">
+          <i class="fa-solid fa-a"></i>
+          <div class="logo-text">Japhet Mashal</div>
+        </div>
+
+        <nav>
+          <div class="togglebtn" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+
+         <ul class="navlinks">
+  <li><a href="#">Home</a></li>
+  <li><a href="#portfolio" class="navlink">Portfolio</a></li>
+  <li><a href="#resume" class="navlink">Resume</a></li>
+  <li><a href="#experience" class="navlink">Blog</a></li>
+  <li><a href="#contact" class="navlink">Contact</a></li>
+</ul>
+        </nav>
+      </header>
+
+      <!-- Hero content -->
+      <div class="container">
+        <div class="hero-pic">
+          <img src="./images/pc.jpg" alt="profile pic">
+        </div>
+
+        <div class="hero-text">
+          <h5>
+            Hi I'm
+            <span class="input">Data Science/ IT Associate/ Network Engineering Intern</span>
+          </h5>
+
+          <h1>About Me</h1>
+
+          <p>
+            I am a results-driven IT professional specializing in Data Analysis, 
+            IT Support, and Network Engineering, with hands-on experience turning complex 
+            data into clear insights and supporting efficient, secure technical environments. 
+            I bring strong skills in Python, SQL, Power BI, Excel, routing, switching, and system administration, 
+            backed by real project experience across analytics, machine learning, and network operations. 
+            Known for my problem-solving mindset, technical versatility, and ability to learn fast, 
+            I am committed to delivering reliable solutions that improve performance and support business goals.
+          </p>
+
+          <p>
+            I work with tools such as Python, MySQL,
+            Excel, and Power BI to design data-driven solutions. I also help individuals and
+            small businesses grow their brands through Digital Marketing and Social Media
+            Management.
+          </p>
+
+          <p>
+            Beyond development, I teach and mentor students in Python programming and data
+            analytics, helping them build relevant tech skills and start their career journeys.
+            My goal is to continue building scalable digital solutions while contributing to
+            business growth and digital transformation in Nigeria and beyond.
+          </p>
+        </div>
+      </div> <!-- .container -->
+    </div> <!-- .wrapper -->
+  </div> <!-- .hero-header -->
+
+  <!-- HERO BUTTONS (single set, horizontal) -->
+  <div class="hero-buttons" role="tablist" aria-label="Sections">
+  <button id="experience-toggle" class="experience-btn" role="tab" aria-controls="experience">My Experience</button>
+  <button id="portfolio-toggle" class="portfolio-btn" role="tab" aria-controls="portfolio">My Projects</button>
+  <button id="certificates-toggle" class="certificate-btn" role="tab" aria-controls="certificates">My Certificates</button>
+  <section id="resume">
+    <a href="./certificates/My Recent CV.pdf" download class="download-btn">Download My CV</a>
+  </section>
+</div>
+
+  <!-- EXPERIENCE (hidden by default) -->
+  <div id="experience" class="experience-section">
+    <h2>Experience</h2>
+
+    <div class="experience-grid">
+      <div class="experience-category">
+        <h3>Professional Roles</h3>
+        <div class="exp-card"><strong>Instructor</strong> – EL Academy Abuja (Python Programming, 2023)</div>
+        <div class="exp-card"><strong>Software Director</strong> – NACOS, FUK Chapter (2024)</div>
+         <div class="exp-card"><strong>Volunteer Data Analytics Coach </strong> – Idealnovate Africa — (2025)</div>
+          <div class="exp-card"><strong>Data Analyst (Contract) </strong> – One StepAhead Consulting Company — 2025 – Present </div>
+      </div>
+
+      <div class="experience-category">
+        <h3>Academic / Training Projects</h3>
+        <p class="exp-sub">Completed during Data Analytics training at IDEALNOVATE Data School:</p>
+        <ul>
+          <li>Teaching Effectiveness Analysis Dashboard</li>
+          <li>Student Performance Analysis (Power BI)</li>
+          <li>Regional Sales Analytics</li>
+          <li>Workforce Performance Analysis</li>
+          <li>Workshop Performance Analytics</li>
+           <li>ML-Based Restaurant Rating Predictor – <em>Paid data science project (published on Medium)</em></li>
+        </ul>
+      </div>
+
+      <div class="experience-category">
+        <h3>Academic Project</h3>
+        <div class="exp-card"><strong>Smartphone Tracking System</strong> – Developed and defended as final year B.Sc. project.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS (full-bleed) -->
+  <section id="skills" class="skills-section full-bleed">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>Data Analysis</h3><p>Microsoft Excel, Pivot Tables, Power BI, Data Visualization, SQL</p></div>
+      <div class="skill-card"><h3>Python & Data Science</h3><p>Pandas, NumPy, Matplotlib, Seaborn</p></div>
+      <div class="skill-card"><h3>IT Training & Mentorship</h3><p>Course design, mentoring, and workshop delivery</p></div>
+      <div class="skill-card"><h3>Productivity Tools</h3><p>Microsoft Word, PowerPoint, Google Meet, Zoom</p></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO PROJECTS -->
+
+  <div id="portfolio" class="portfolio-projects">
+    <!-- Use grid to render many cards -->
+
+    <div class="project">
+      <img src="./images/Workforce Performance.png" alt="HR Dashboard">
+      <h3>Workforce Performance Analytics Dashboard</h3>
+      <p>Built with Power BI, providing insights into employee performance, service requests, and operational efficiency.</p>
+      <a href="https://github.com/samuelochochepeter/hr_dashboard" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <img src="./images/Data.jpg" alt="Restaurant Predictor">
+      <h3>ML-based Restaurant Rating Predictor</h3>
+      <p>A machine learning model that predicts restaurant ratings based on user feedback and operational features.</p>
+      <a href="https://medium.com/@samuelochochepeterfrancis1/from-data-to-dining-machine-learning-based-restaurant-rating-prediction-81aeeac2d625" target="_blank" rel="noopener">Read on Medium</a>
+    </div>
+    
+    <div class="project">
+      <img src="./images/Teaching Effectiveness.png" alt="Teaching Effectiveness">
+      <h3>Teaching Effectiveness Analysis</h3>
+      <p>Data analytics dashboard that evaluates teaching performance based on student feedback and course delivery metrics.</p>
+      <a href="https://github.com/samuelochochepeter/Teaching_Rate_Effectiveness" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <img src="./images/Student Performance.png" alt="Student Performance">
+      <h3>Student Performance Analysis</h3>
+      <p>An analytical dashboard that monitors student grades and highlights trends in academic performance.</p>
+      <a href="https://github.com/samuelochochepeter/Student_Performance" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <img src="./images/Regional Sale.png" alt="Regional Sale">
+      <h3>Regional Sales Analysis</h3>
+      <p>A Power BI dashboard designed to analyse product sales across different regions and identify customer trends.</p>
+      <a href="https://github.com/samuelochochepeter/Regional_Sales" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <img src="./images/Workshop.png" alt="Workshop Analysis">
+      <h3>Workshop Performance Analysis</h3>
+      <p>Power BI dashboard used to monitor workshop attendance, effectiveness, and participant feedback.</p>
+      <a href="https://github.com/samuelochochepeter/Workshop_Analysis" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+
+  <!-- CERTIFICATES -->
+
+  <div id="certificates" class="certificates">
+    <div class="certificate">
+      <img src="./certificates/Introduction to Power BI.png" alt="Front-End Certificate">
+      <h3>Introduction to Power BI - Havron (2023)</h3>
+      <a href="./certificates/FRONT-END DEVELOPMENT.png" download>Download Certificate</a>
+    </div>
+
+    <div class="certificate">
+      <img src="./certificates/Data Analysis.jpg" alt="JDPC Certificate">
+      <h3>DATA ANALYTICS - EXPLORE AI ACADEMY (2024)</h3>
+      <a href="./certificates/Data Analysis.jpg" download>Download Certificate</a>
+    </div>
+
+    <div class="certificate">
+      <img src="./certificates/AI Business.jpg" alt="AI CAREER">
+      <h3>Certificate of Achievement - AI CAREER ESSENTIA (2025)</h3>
+      <a href="./certificates/AI Business.jpg" download>Download Certificate</a>
+    </div>
+
+    <div class="certificate">
+      <img src="./certificates/Axia Data Science.png" alt="DATA SCIENCE">
+      <h3>DATA SCIENCE - AXIA AFRICA (2025)</h3>
+      <a href="./certificates/Axia Data Science.pdf" download>Download Certificate</a>
+    </div>
+
+    <div class="certificate">
+      <img src="./certificates/CPN.png" alt="CPN">
+      <h3>Level 5 Data Science (NSQ) – Computer Professionals (Registration Council of Nigeria – CPN) (2025)</h3>
+      <a href="./certificates/CPN_NSQ_Certificate (1).pdf" download>Download Certificate</a>
+    </div>
+
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="status"></p>
+</section>
+
+  <footer>
+    <div class="social">
+      <a href="https://www.facebook.com/SamOchochePDigitalHub"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://www.linkedin.com/in/samuel-ochoche-peter-404149282/"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/samuel_ochoche_peter_francis/"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/2348117027263"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <p>&copy; 2025 Japhet Mashal. All rights reserved.</p>
+  </footer>
+
+  <!-- typed.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <!-- Page JS -->
+  <script>
+    // mobile nav toggle
+    const togglebtn = document.querySelector(".togglebtn");
+    const nav = document.querySelector(".navlinks");
+    if (togglebtn && nav) {
+      togglebtn.addEventListener("click", function () {
+        this.classList.toggle("click");
+        nav.classList.toggle("open");
+      });
+    }
+
+    // typed.js
+    new Typed(".input", {
+      strings: [
+        "Data Analyst",
+        "Tech Instructor & Mentor",
+        "Entrepreneur"
+      ],
+      typeSpeed: 70,
+      backSpeed: 55,
+      loop: true
+    });
+
+
+    
+   // Hero button toggle (you already have this)
+const sections = {
+  'experience-toggle': document.querySelector('#experience'),
+  'portfolio-toggle': document.querySelector('#portfolio'),
+  'certificates-toggle': document.querySelector('#certificates')
+};
+
+document.querySelectorAll('.hero-buttons button').forEach(btn => {
+  btn.addEventListener('click', function (e) {
+    e.preventDefault();
+    const id = this.id;
+    const target = sections[id];
+    if (!target) return;
+
+    // close all
+    Object.values(sections).forEach(s => s.classList.remove('show'));
+
+    // toggle logic
+    const wasOpen = target.classList.contains('show');
+    if (!wasOpen) {
+      target.classList.add('show');
+      setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+    }
+  });
+});
+
+// ✅ Navbar integration (reuse sections)
+document.querySelectorAll('.navlinks a').forEach(link => {
+  link.addEventListener('click', function (e) {
+    const href = this.getAttribute('href');
+
+    // map navbar items to hero sections
+    const navMap = {
+      '#experience': 'experience-toggle',  // Blog → Experience
+      '#portfolio': 'portfolio-toggle',   // Portfolio → Projects
+      '#certificates': 'certificates-toggle', // if needed later
+    };
+
+    if (navMap[href]) {
+      e.preventDefault();
+      const target = sections[navMap[href]];
+      if (!target) return;
+
+      // close all
+      Object.values(sections).forEach(s => s.classList.remove('show'));
+
+      // open target
+      target.classList.add('show');
+      setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+    }
+
+    // Resume is a normal section (no toggle), let it scroll
+    // Contact also scrolls normally
+  });
+});
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+    emailjs.init("GvY9-T9e5iZLicCOf"); // ✅ Replace with your actual EmailJS public key
+
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      var params = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        message: document.getElementById("message").value.trim()
+      };
+
+      emailjs.send("service_vsqdoxh", "template_2g5ombg", params)
+        .then(function (response) {
+          document.getElementById("status").innerText = "✅ Message Sent Successfully!";
+          document.getElementById("status").style.color = "limegreen";
+          document.getElementById("contact-form").reset();
+        }, function (error) {
+          document.getElementById("status").innerText = "❌ Failed to Send Message!";
+          document.getElementById("status").style.color = "red";
+        });
+    });
+  });
+
+  
+  </script>
+</body>
+</html>
